@@ -1,0 +1,71 @@
+# FileQL - File-based Text-to-SQL
+
+# Environment
+.env
+.env.local
+*.env
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+ENV/
+.venv/
+.eggs/
+*.egg-info/
+*.egg
+dist/
+build/
+.mypy_cache/
+.pytest_cache/
+
+# Node.js
+node_modules/
+.next/
+out/
+*.local
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs
+*.log
+logs/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Debug & temp files
+debug_*.py
+fix_*.py
+migrate_*.py
+error.txt
+nul
+*.tmp
+*.bak
+
+# Data files (user-specific)
+backend/data/
+*.db
+*.sqlite
+
+# Design docs (internal only)
+DESIGN_PLAN.md
+AGENTIC_RETRIEVAL_DESIGN.md
+*.pdf
+
+# OpenCode
+.opencode/

@@ -1,0 +1,35 @@
+# FastAPI + server
+fastapi>=0.115.0,<1.0
+uvicorn[standard]>=0.34.0
+python-multipart>=0.0.18
+websockets>=14.0
+
+# Pydantic
+pydantic>=2.10.0,<3.0
+pydantic-settings>=2.7.0,<3.0
+
+# Database drivers
+asyncpg>=0.30.0
+aiomysql>=0.2.0
+aioodbc>=0.5.0
+# Install Snowflake connector with secure local storage to cache MFA/OAuth tokens
+snowflake-connector-python[secure-local-storage]>=3.12.0
+
+# LLM
+litellm>=1.55.0
+
+# SQL parsing & validation
+sqlglot>=26.0.0
+
+# Metadata formats
+pyyaml>=6.0
+markdown-it-py>=3.0.0
+
+# Search & storage
+aiosqlite>=0.20.0
+
+# Security
+cryptography>=44.0.0
+
+# Utilities
+python-dotenv>=1.0.0
